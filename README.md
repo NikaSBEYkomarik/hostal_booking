@@ -1,5 +1,7 @@
 # hostal_booking
 
+https://docs.google.com/spreadsheets/d/1nynIuMkzFl4TzrMIjLw1uFIHTHSe_wCkioa1UcLNLX0/edit?hl=ru&gid=0#gid=0
+
 ТЗ
 Разработать базу данных для автоматизации процессов бронирования номеров в отелях. Система должна обеспечивать хранение информации о гостях (номера телефонов, паспортные данные, email), занятных номерах, статус оплаты.
 
