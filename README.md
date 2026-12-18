@@ -11,3 +11,5 @@ https://docs.google.com/spreadsheets/d/1nynIuMkzFl4TzrMIjLw1uFIHTHSe_wCkioa1UcLN
 Стэк
 Язык	java 
 СУБД	SQLlite
+
+<img width="775" height="721" alt="Снимок экрана 2026-12-18 164954" src="https://github.com/user-attachments/assets/6ba0a8c5-bb11-4bdf-9650-eb20b843bdf7" />
